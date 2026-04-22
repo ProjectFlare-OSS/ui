@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.wrappers.WrapperFire xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:elevation="@dimen/elevation_volume_panel"
+    android:outlineProvider="bounds">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="bottom"
+        android:id="@+id/toggle_mute_btn"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_marginBottom="14dp"/>
+</com.tombayley.volumepanel.service.ui.wrappers.WrapperFire>

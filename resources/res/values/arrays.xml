@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="default_custom_style_gradient_accent_colors">
+        <item>#1e74f6</item>
+        <item>#d61313</item>
+    </array>
+    <array name="entries_custom_style_expand_btn_positions">
+        <item>@string/expand_btn_position_inside_wrapper_end</item>
+        <item>@string/expand_btn_position_outside_wrapper_end</item>
+    </array>
+    <array name="entries_custom_style_slider_types">
+        <item>@string/slider_type_track</item>
+        <item>@string/slider_type_fill</item>
+        <item>@string/style_wave</item>
+        <item>@string/style_fire</item>
+    </array>
+    <array name="icons_custom_style_slider_types">
+        <item>@drawable/ic_slider_vertical_alt_filled</item>
+        <item>@drawable/ic_slider_fill</item>
+        <item>@drawable/ic_waves</item>
+        <item>@drawable/ic_fire</item>
+    </array>
+    <array name="panel_position_side_entries">
+        <item>@string/left</item>
+        <item>@string/right</item>
+        <item>@string/top</item>
+        <item>@string/bottom</item>
+    </array>
+    <array name="panel_position_side_icons">
+        <item>@drawable/ic_arrow_left</item>
+        <item>@drawable/ic_arrow_right</item>
+        <item>@drawable/ic_arrow_up</item>
+        <item>@drawable/ic_arrow_down</item>
+    </array>
+    <array name="panel_position_side_values">
+        <item>@string/key_panel_position_left</item>
+        <item>@string/key_panel_position_right</item>
+        <item>@string/key_panel_position_top</item>
+        <item>@string/key_panel_position_bottom</item>
+    </array>
+    <array name="style_feed_sort_by">
+        <item>@string/sort_new</item>
+        <item>@string/sort_top_last_day</item>
+        <item>@string/sort_top_last_week</item>
+        <item>@string/sort_top_last_month</item>
+        <item>@string/sort_top_last_year</item>
+        <item>@string/sort_top_all</item>
+    </array>
+    <array name="value_custom_style_accent_color_types">
+        <item>@string/value_custom_style_accent_color_type_solid</item>
+        <item>@string/value_custom_style_accent_color_type_gradient</item>
+    </array>
+    <array name="value_custom_style_accent_gradient_types">
+        <item>@string/value_custom_style_accent_gradient_type_none</item>
+        <item>@string/value_custom_style_accent_gradient_type_reflect</item>
+        <item>@string/value_custom_style_accent_gradient_type_pulse</item>
+    </array>
+    <array name="value_custom_style_expand_btn_positions">
+        <item>@string/value_custom_style_expand_btn_position_inside_wrapper_end</item>
+        <item>@string/value_custom_style_expand_btn_position_outside_wrapper_end</item>
+    </array>
+    <array name="value_custom_style_panel_positions">
+        <item>@string/value_custom_style_panel_position_left</item>
+        <item>@string/value_custom_style_panel_position_right</item>
+        <item>@string/value_custom_style_panel_position_top</item>
+        <item>@string/value_custom_style_panel_position_bottom</item>
+    </array>
+    <array name="value_custom_style_slider_directions">
+        <item>@string/value_custom_style_slider_direction_right_left</item>
+        <item>@string/value_custom_style_slider_direction_left_right</item>
+        <item>@string/value_custom_style_slider_direction_bot_top</item>
+        <item>@string/value_custom_style_slider_direction_top_bot</item>
+    </array>
+    <array name="value_custom_style_slider_types">
+        <item>@string/value_custom_style_slider_type_track</item>
+        <item>@string/value_custom_style_slider_type_fill</item>
+        <item>@string/value_custom_style_slider_type_wave</item>
+        <item>@string/value_custom_style_slider_type_fire</item>
+    </array>
+    <array name="value_custom_style_wrapper_items">
+        <item>@string/value_custom_style_wrapper_item_percent</item>
+        <item>@string/value_custom_style_wrapper_item_current_max</item>
+        <item>@string/value_custom_style_wrapper_item_icon</item>
+        <item>@string/value_custom_style_wrapper_item_name</item>
+    </array>
+    <array name="value_custom_style_wrappers_layout_types">
+        <item>@string/value_custom_style_wrappers_layout_type_separate</item>
+        <item>@string/value_custom_style_wrappers_layout_type_merged</item>
+    </array>
+</resources>

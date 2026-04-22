@@ -1,0 +1,19 @@
+package ads_mobile_sdk;
+
+import android.view.View;
+import com.google.android.gms.ads.mediation.rtb.RtbAdapter;
+import defpackage.zs4;
+
+/* JADX INFO: compiled from: r8-map-id-aac7fe1e18fbe6e7401f131ee32a7556f330ea2e966dec66d69adec84b94a114 */
+/* JADX INFO: loaded from: classes.dex */
+public final class bl2 extends rz0 implements zs4 {
+    public final RtbAdapter b;
+    public View c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public bl2(RtbAdapter rtbAdapter) {
+        super(rtbAdapter);
+        rtbAdapter.getClass();
+        this.b = rtbAdapter;
+    }
+}

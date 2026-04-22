@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.panels.PanelEMUI xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingBottom="10dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <include layout="@layout/panel_shortcuts"/>
+    <com.tombayley.volumepanel.service.ui.views.SliderArea
+        android:id="@+id/slider_area"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:animateLayoutChanges="true"
+        style="@style/DefaultPanelSliderFlex"/>
+</com.tombayley.volumepanel.service.ui.panels.PanelEMUI>

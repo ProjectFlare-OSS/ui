@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">কোনো সংযুক্ত ডিভাইস নেই</string>
+    <string name="quick_settings_footer_audio_headset">হেডসেট</string>
+    <string name="quick_settings_footer_audio_speaker">ফোন স্পীকার</string>
+</resources>

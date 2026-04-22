@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">Nema povezanog uređaja</string>
+    <string name="quick_settings_footer_audio_headset">Slušalice</string>
+    <string name="quick_settings_footer_audio_speaker">Zvučnik telefona</string>
+</resources>

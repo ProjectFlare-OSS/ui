@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/style_fire">
+        <com.tombayley.volumepanel.app.ui.preferences.CustomSwitchPreference
+            android:icon="@drawable/ic_particles"
+            android:title="@string/particle_effects"
+            android:key="@string/key_fire_particles"
+            android:defaultValue="@bool/default_fire_particles"/>
+    </PreferenceCategory>
+</PreferenceScreen>

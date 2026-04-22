@@ -1,0 +1,18 @@
+package defpackage;
+
+import org.chromium.net.UrlRequest;
+
+/* JADX INFO: compiled from: r8-map-id-aac7fe1e18fbe6e7401f131ee32a7556f330ea2e966dec66d69adec84b94a114 */
+/* JADX INFO: loaded from: classes.dex */
+public final class s84 extends UrlRequest.StatusListener {
+    public final UrlRequest.StatusListener a;
+
+    public s84(UrlRequest.StatusListener statusListener) {
+        this.a = statusListener;
+    }
+
+    @Override // org.chromium.net.UrlRequest.StatusListener
+    public final void onStatus(int i) {
+        this.a.onStatus(i);
+    }
+}

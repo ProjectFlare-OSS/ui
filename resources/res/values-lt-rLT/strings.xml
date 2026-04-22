@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">Nėra prijungto įrenginio</string>
+    <string name="quick_settings_footer_audio_headset">Ausinės</string>
+    <string name="quick_settings_footer_audio_speaker">Telefono garsiakalbis</string>
+</resources>

@@ -1,0 +1,81 @@
+package ads_mobile_sdk;
+
+import defpackage.qt4;
+
+/* JADX INFO: compiled from: r8-map-id-aac7fe1e18fbe6e7401f131ee32a7556f330ea2e966dec66d69adec84b94a114 */
+/* JADX INFO: loaded from: classes.dex */
+public final class s80 implements qt4 {
+    public final b80 a;
+    public rh2 b;
+    public defpackage.rr c;
+    public qd2 d;
+    public e91 e;
+    public d01 f;
+    public Boolean g;
+    public ke2 h;
+    public Boolean i;
+    public d6 j;
+
+    public s80(b80 b80Var) {
+        this.a = b80Var;
+    }
+
+    @Override // defpackage.qt4
+    public final Object a(boolean z) {
+        this.g = Boolean.valueOf(z);
+        return this;
+    }
+
+    @Override // defpackage.qt4
+    public final Object b(boolean z) {
+        this.i = Boolean.FALSE;
+        return this;
+    }
+
+    @Override // defpackage.qt4
+    public final Object a(defpackage.h6 h6Var) {
+        h6Var.getClass();
+        this.c = h6Var;
+        return this;
+    }
+
+    @Override // defpackage.qt4
+    public final Object a(d01 d01Var) {
+        d01Var.getClass();
+        this.f = d01Var;
+        return this;
+    }
+
+    @Override // defpackage.qt4
+    public final Object a(e91 e91Var) {
+        e91Var.getClass();
+        this.e = e91Var;
+        return this;
+    }
+
+    @Override // defpackage.qt4
+    public final Object a(d6 d6Var) {
+        this.j = d6Var;
+        return this;
+    }
+
+    @Override // defpackage.qt4
+    public final Object a(qd2 qd2Var) {
+        qd2Var.getClass();
+        this.d = qd2Var;
+        return this;
+    }
+
+    @Override // defpackage.qt4
+    public final Object a(ke2 ke2Var) {
+        this.h = ke2Var;
+        return this;
+    }
+
+    @Override // defpackage.qt4
+    public final Object a(rh2 rh2Var) {
+        rh2Var.getClass();
+        this.b = rh2Var;
+        return this;
+    }
+}

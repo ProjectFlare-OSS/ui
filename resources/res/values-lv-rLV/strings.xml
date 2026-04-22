@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">Nav savienota neviena ierīce</string>
+    <string name="quick_settings_footer_audio_headset">Austiņas ar mikrofonu</string>
+    <string name="quick_settings_footer_audio_speaker">Tālruņa skaļrunis</string>
+</resources>

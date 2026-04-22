@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+        <com.tombayley.preferences.AdvancedSeekBarLayout
+            android:id="@+id/thickness_layout"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:attr_seekbar_max="10"
+            app:attr_seekbar_min="1"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/thickness"/>
+        <com.tombayley.volumepanel.app.ui.extensions.SwitcherXLayout
+            android:textColor="?attr/colorTextSoft"
+            android:id="@+id/switcherx_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:attr_title="@string/animate"/>
+        <com.tombayley.preferences.AdvancedSeekBarLayout
+            android:id="@+id/anim_duration_layout"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:attr_seekbar_max="@integer/custom_style_outline_duration_max"
+            app:attr_seekbar_min="@integer/custom_style_outline_duration_min"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/anim_duration"/>
+    </LinearLayout>
+</ScrollView>

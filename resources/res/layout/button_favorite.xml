@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.like.LikeButton
+        android:layout_gravity="center_vertical"
+        android:id="@+id/heart_btn"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        app:icon_size="14dp"
+        app:icon_type="heart"
+        app:like_drawable="@drawable/heart_on"
+        app:unlike_drawable="@drawable/heart_off"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textColor="?attr/colorTextSoft"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/num_favs_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:alpha="0.9"
+        android:fontFamily="@font/montserrat"
+        android:layout_marginStart="12dp"/>
+</merge>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.bottomnav.BottomNavTab xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="@drawable/radial_gradient_fade"
+    android:paddingTop="7dp"
+    android:paddingBottom="2dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.tombayley.bottomnav.ImageViewNoStateChange
+        android:id="@+id/icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:gravity="center"
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</com.tombayley.bottomnav.BottomNavTab>

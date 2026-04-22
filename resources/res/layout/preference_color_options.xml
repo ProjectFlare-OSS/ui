@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp">
+    <TextView
+        android:id="@android:id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/App.Preference.Title"/>
+    <TextView
+        android:id="@android:id/summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/App.Preference.Summary"/>
+    <com.google.android.material.button.MaterialButtonToggleGroup
+        android:gravity="center"
+        android:id="@+id/color_type_toggle_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:selectionRequired="true"
+        app:singleSelection="true"
+        style="@style/Widget.App.ButtonToggleGroup">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/color_type_solid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/color_type_solid"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            app:icon="@drawable/ic_solid_color"
+            style="@style/ToggleButton"/>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/color_type_gradient"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/color_type_gradient"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            app:icon="@drawable/ic_gradient"
+            style="@style/ToggleButton"/>
+    </com.google.android.material.button.MaterialButtonToggleGroup>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/style_ios">
+        <com.tombayley.volumepanel.app.ui.preferences.CustomSwitchPreference
+            android:icon="@drawable/ic_dim_background"
+            android:title="@string/ios_dim_background_while_sliding"
+            android:key="@string/key_ios_dim_background_while_sliding"
+            android:defaultValue="@bool/default_ios_dim_background_while_sliding"/>
+    </PreferenceCategory>
+</PreferenceScreen>

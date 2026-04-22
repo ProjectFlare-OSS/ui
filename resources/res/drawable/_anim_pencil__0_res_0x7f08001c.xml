@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:name="vector"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:name="group"
+        android:pivotX="12"
+        android:pivotY="12">
+        <path
+            android:name="path"
+            android:pathData="M 8.077 19.25 L 4.779 19.221 L 4.75 15.923 L 12.513 8.16 L 15.84 11.487 Z M 18.949 6.924 L 17.076 5.051 C 16.674 4.649 16.023 4.649 15.622 5.051 L 14.264 6.409 L 17.591 9.736 L 18.949 8.378 C 19.35 7.977 19.35 7.326 18.949 6.924 Z"
+            android:strokeColor="#000000"
+            android:strokeWidth="1.5"
+            android:strokeMiterLimit="10"/>
+    </group>
+    <group android:name="group_1">
+        <path
+            android:name="path_1"
+            android:pathData="M 3.5 22 L 20.5 22"
+            android:strokeColor="#000000"
+            android:strokeWidth="1.5"
+            android:trimPathStart="1"
+            android:strokeMiterLimit="10"/>
+    </group>
+    <group android:name="group_2">
+        <clip-path
+            android:name="mask"
+            android:pathData="M 0 20 L 24 20 L 24 24 L 0 24 Z"/>
+        <path
+            android:name="path_2"
+            android:fillColor="#000"
+            android:pathData="M 12.513 7.1 L 3.997 15.615 L 4.036 19.964 L 8.385 20.003 L 16.9 11.487 Z M 19.479 6.394 L 17.606 4.521 C 16.938 3.849 15.762 3.849 15.091 4.521 L 13.203 6.41 L 17.591 10.797 L 19.48 8.908 C 20.173 8.215 20.173 7.087 19.479 6.394 Z"
+            android:strokeWidth="1"/>
+    </group>
+</vector>

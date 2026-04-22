@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">કોઈ ડિવાઈસ કનેક્ટ કરેલ નથી</string>
+    <string name="quick_settings_footer_audio_headset">હેડસેટ</string>
+    <string name="quick_settings_footer_audio_speaker">ફોનના સ્પીકર</string>
+</resources>

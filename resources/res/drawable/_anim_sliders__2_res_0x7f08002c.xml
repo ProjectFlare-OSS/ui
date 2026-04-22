@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator
+        android:interpolator="@android:anim/anticipate_interpolator"
+        android:duration="500"
+        android:valueFrom="M 3.856 8.801 L 5.68 8.801 L 5.68 21.967 C 5.68 22.47 5.272 22.879 4.768 22.879 C 4.265 22.879 3.856 22.471 3.856 21.967 L 3.856 8.801 Z"
+        android:valueTo="M 3.856 18.801 L 5.68 18.801 L 5.68 21.967 C 5.68 22.47 5.272 22.879 4.768 22.879 C 4.265 22.879 3.856 22.471 3.856 21.967 L 3.856 8.801 Z"
+        android:valueType="pathType"
+        android:propertyName="pathData"/>
+    <objectAnimator
+        android:interpolator="@android:anim/anticipate_overshoot_interpolator"
+        android:duration="550"
+        android:startOffset="450"
+        android:valueFrom="M 3.856 18.801 L 5.68 18.801 L 5.68 21.967 C 5.68 22.47 5.272 22.879 4.768 22.879 C 4.265 22.879 3.856 22.471 3.856 21.967 L 3.856 8.801 Z"
+        android:valueTo="M 3.856 8.801 L 5.68 8.801 L 5.68 21.967 C 5.68 22.47 5.272 22.879 4.768 22.879 C 4.265 22.879 3.856 22.471 3.856 21.967 L 3.856 8.801 Z"
+        android:valueType="pathType"
+        android:propertyName="pathData"/>
+</set>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/style_oxygen_os">
+        <com.tombayley.preferences.IconPreference
+            android:title="@string/custom_panel_shortcut_button_top"
+            android:key="@string/key_oxygen_os_panel_shortcut_top"
+            android:summary="@string/custom_panel_shortcut_button_desc"
+            android:defaultValue="@integer/default_oxygen_os_panel_shortcut_top"
+            app:attr_iconColor="?attr/colorTextSecondary"
+            app:iconSpaceReserved="false"/>
+        <com.tombayley.preferences.IconPreference
+            android:title="@string/custom_panel_shortcut_button"
+            android:key="@string/key_oxygen_os_panel_shortcut"
+            android:summary="@string/custom_panel_shortcut_button_desc"
+            android:defaultValue="@integer/default_oxygen_os_panel_shortcut"
+            app:attr_iconColor="?attr/colorTextSecondary"
+            app:iconSpaceReserved="false"/>
+    </PreferenceCategory>
+</PreferenceScreen>

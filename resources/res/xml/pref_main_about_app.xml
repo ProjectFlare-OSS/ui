@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/about_app">
+        <Preference
+            android:icon="@drawable/ic_color"
+            android:title="@string/app_theme"
+            android:key="app_theme"/>
+        <Preference
+            android:icon="@drawable/ic_play_store"
+            android:title="@string/more_apps"
+            android:key="more_apps"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/feedback">
+        <Preference
+            android:icon="@drawable/ic_help"
+            android:title="@string/faq"
+            android:key="faq"/>
+        <Preference
+            android:icon="@drawable/ic_suggest_idea"
+            android:title="@string/feedback_suggest_feature"
+            android:key="add_suggestion"/>
+        <Preference
+            android:icon="@drawable/ic_report_bug"
+            android:title="@string/feedback_report_bug"
+            android:key="report_bug"/>
+        <Preference
+            android:icon="@drawable/ic_star"
+            android:title="@string/write_review"
+            android:key="review"/>
+        <Preference
+            android:icon="@drawable/ic_donate"
+            android:title="@string/support_development"
+            android:key="donate"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/extras">
+        <Preference
+            android:icon="@drawable/ic_language"
+            android:title="@string/help_translate"
+            android:key="help_translate"/>
+        <Preference
+            android:icon="@drawable/ic_text"
+            android:title="@string/app_language"
+            android:key="app_language"/>
+        <Preference
+            android:icon="@drawable/ic_mail"
+            android:title="@string/send_email"
+            android:key="email"/>
+        <Preference
+            android:icon="@drawable/ic_privacy_policy"
+            android:title="@string/privacy_policy"
+            android:key="privacy_policy"/>
+        <Preference
+            android:icon="@drawable/ic_licenses"
+            android:title="@string/licenses"
+            android:key="licenses"/>
+        <Preference
+            android:icon="@drawable/ic_translate"
+            android:title="@string/translators"
+            android:key="translators"/>
+        <Preference
+            android:title="@string/reset_ad_preferences"
+            android:key="reset_ad_personalization"
+            app:isPreferenceVisible="false"/>
+    </PreferenceCategory>
+</PreferenceScreen>

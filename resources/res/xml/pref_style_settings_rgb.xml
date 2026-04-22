@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/style_rgb">
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:icon="@drawable/ic_border"
+            android:key="@string/key_rgb_border_thickness"
+            android:defaultValue="@integer/default_rgb_border_thickness"
+            app:attr_seekbar_max="@integer/rgb_border_thickness_max"
+            app:attr_seekbar_min="@integer/rgb_border_thickness_min"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/rgb_stroke_thickness"/>
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:icon="@drawable/ic_speed"
+            android:key="@string/key_rgb_anim_speed"
+            android:defaultValue="@integer/default_rgb_anim_speed"
+            app:attr_seekbar_max="@integer/rgb_anim_speed_max"
+            app:attr_seekbar_min="@integer/rgb_anim_speed_min"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/anim_speed"/>
+        <com.tombayley.volumepanel.app.ui.modules.preferences.MultiColorListPreference
+            android:icon="@drawable/ic_color"
+            android:title="@string/rgb_pref_color_picker"
+            android:key="@string/key_rgb_colors"/>
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/style_wave">
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:icon="@drawable/ic_speed"
+            android:key="@string/key_wave_speed"
+            android:defaultValue="@integer/wave_speed_default"
+            app:attr_seekbar_max="@integer/wave_speed_max"
+            app:attr_seekbar_min="@integer/wave_speed_min"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/wave_speed"/>
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:icon="@drawable/ic_height"
+            android:key="@string/key_wave_height"
+            android:defaultValue="@integer/wave_height_default"
+            app:attr_seekbar_max="@integer/wave_height_max"
+            app:attr_seekbar_min="@integer/wave_height_min"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/wave_height"/>
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:icon="@drawable/ic_waves"
+            android:key="@string/key_wave_count"
+            android:defaultValue="@integer/wave_count_default"
+            app:attr_seekbar_max="@integer/wave_count_max"
+            app:attr_seekbar_min="@integer/wave_count_min"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/wave_count"/>
+        <com.tombayley.volumepanel.app.ui.preferences.CustomSwitchPreference
+            android:icon="@drawable/ic_particles"
+            android:title="@string/particle_effects"
+            android:key="@string/key_wave_particles"
+            android:defaultValue="@bool/default_wave_particles"/>
+    </PreferenceCategory>
+</PreferenceScreen>

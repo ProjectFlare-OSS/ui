@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.panels.PanelIosOverlay xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.cardview.widget.CardView
+        android:id="@+id/panel_card"
+        android:layout_width="@dimen/ios_overlay_panel_size"
+        android:layout_height="@dimen/ios_overlay_panel_size"
+        app:cardElevation="0dp"/>
+</com.tombayley.volumepanel.service.ui.panels.PanelIosOverlay>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:weightSum="2">
+    <com.google.android.material.button.MaterialButton
+        android:gravity="center"
+        android:id="@+id/style_feed_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:text="@string/main_menu_btn_style_feed"
+        android:layout_weight="1"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:layout_marginEnd="6dp"
+        android:stateListAnimator="@null"
+        app:icon="@drawable/ic_styles_new"
+        style="@style/Button.Outlined.Large"/>
+    <com.google.android.material.button.MaterialButton
+        android:gravity="center"
+        android:id="@+id/create_custom_style_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:text="@string/main_menu_btn_style_creator"
+        android:layout_weight="1"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:layout_marginStart="6dp"
+        android:stateListAnimator="@null"
+        app:icon="@drawable/ic_pencil_hollow"
+        style="@style/Button.Outlined.Large"/>
+</LinearLayout>

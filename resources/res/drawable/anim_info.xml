@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/_anim_info__0_res_0x7f080011">
+    <target
+        android:name="path_1"
+        android:animation="@drawable/_anim_info__1_res_0x7f080012"/>
+    <target
+        android:name="filled"
+        android:animation="@drawable/_anim_info__2_res_0x7f080013"/>
+    <target
+        android:name="path_2"
+        android:animation="@drawable/_anim_info__3_res_0x7f080014"/>
+    <target
+        android:name="path"
+        android:animation="@drawable/_anim_info__4_res_0x7f080015"/>
+    <target
+        android:name="group"
+        android:animation="@drawable/_anim_info__5_res_0x7f080016"/>
+    <target
+        android:name="group_1"
+        android:animation="@drawable/_anim_info__6_res_0x7f080017"/>
+</animated-vector>

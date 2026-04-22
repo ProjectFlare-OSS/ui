@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/premium_type_badge_rewarded_ad"
+        android:pathData="M0,0l24,0l0,24z"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M15.112,3.769l3.643,2.322l-3.643,2.322V3.769M13.729,1.253v9.677l7.603,-4.838L13.729,1.253z"/>
+</vector>

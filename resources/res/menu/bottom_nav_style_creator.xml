@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/anim_s_feed"
+        android:id="@+id/nav_custom_style_feed"
+        android:title="@string/style_feed"/>
+    <item
+        android:icon="@drawable/anim_s_pencil"
+        android:id="@+id/nav_custom_style_creator"
+        android:title="@string/nav_style_creator"/>
+</menu>

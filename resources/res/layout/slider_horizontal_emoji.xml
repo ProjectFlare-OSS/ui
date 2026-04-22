@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.sliders.StyleHorizontalEmoji xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.bernaferrari.emojislider.EmojiSlider
+        android:id="@+id/slider"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:allow_reselection="true"
+        app:emoji=""
+        app:register_touches_outside_thumb="true"
+        app:should_display_average="false"
+        app:thumb_size_percent_on_pressed="0.7"/>
+</com.tombayley.volumepanel.service.ui.sliders.StyleHorizontalEmoji>

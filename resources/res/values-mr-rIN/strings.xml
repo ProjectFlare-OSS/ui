@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">जोडलेले साधन नाही</string>
+    <string name="quick_settings_footer_audio_headset">हेडसेट</string>
+    <string name="quick_settings_footer_audio_speaker">फोन स्पीकर</string>
+</resources>

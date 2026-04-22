@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.wrappers.WrapperHorizontalEmoji xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/toggle_mute_btn"
+        android:background="@drawable/ripple_circle_inside"
+        android:layout_width="50dp"
+        android:layout_height="match_parent"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"/>
+    <include
+        android:id="@+id/slider"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        layout="@layout/slider_horizontal_emoji"/>
+</com.tombayley.volumepanel.service.ui.wrappers.WrapperHorizontalEmoji>

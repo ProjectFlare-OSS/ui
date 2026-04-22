@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@drawable/ic_shortcut_show_volume_panel"
+        android:shortcutId="show_volume_panel"
+        android:shortcutShortLabel="@string/shortcut_show_volume_panel">
+        <intent
+            android:targetPackage="com.tombayley.volumepanel"
+            android:action="com.tombayley.volumepanel.SHOW_VOLUME_PANEL"
+            android:targetClass="com.tombayley.volumepanel.app.ui.widgetshortcut.OpenPanelShortcutActivity"/>
+    </shortcut>
+</shortcuts>

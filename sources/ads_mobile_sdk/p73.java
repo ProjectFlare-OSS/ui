@@ -1,0 +1,12 @@
+package ads_mobile_sdk;
+
+/* JADX INFO: compiled from: r8-map-id-aac7fe1e18fbe6e7401f131ee32a7556f330ea2e966dec66d69adec84b94a114 */
+/* JADX INFO: loaded from: classes.dex */
+public enum p73 {
+    RESULT_UNKNOWN,
+    RESULT_NOOP_LOCAL_PROGRAM_STILL_VALID,
+    RESULT_UPDATED,
+    RESULT_NOOP_NO_NEW_PROGRAM,
+    RESULT_FAILURE_INVALID_RESPONSE,
+    RESULT_FAILURE_FETCHER_HTTP_RUNTIME_EXCEPTION
+}

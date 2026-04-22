@@ -1,0 +1,67 @@
+package ads_mobile_sdk;
+
+import defpackage.a74;
+import defpackage.gs4;
+import defpackage.hi4;
+
+/* JADX INFO: compiled from: r8-map-id-aac7fe1e18fbe6e7401f131ee32a7556f330ea2e966dec66d69adec84b94a114 */
+/* JADX INFO: loaded from: classes.dex */
+public final class m10 extends ro0 {
+    private static final m10 DEFAULT_INSTANCE;
+    private static volatile gs4 PARSER = null;
+    public static final int c = 1;
+    public static final int d = 2;
+    public static final int e = 3;
+    public static final int f = 4;
+    private int action_;
+    private int bitField0_;
+    private long intervalMsec_;
+    private boolean isTerminalAction_;
+    private int surface_;
+
+    static {
+        m10 m10Var = new m10();
+        DEFAULT_INSTANCE = m10Var;
+        ro0.a(m10.class, m10Var);
+    }
+
+    @Override // ads_mobile_sdk.ro0
+    public final Object a(int i, ro0 ro0Var) {
+        gs4 qo0Var;
+        int iD = a74.d(i);
+        if (iD == 0) {
+            return (byte) 1;
+        }
+        if (iD == 2) {
+            return new fe2(DEFAULT_INSTANCE, "\u0001\u0004\u0000\u0001\u0001\u0004\u0004\u0000\u0000\u0000\u0001᠌\u0000\u0002᠌\u0001\u0003ဇ\u0002\u0004ဂ\u0003", new Object[]{"bitField0_", "surface_", k10.a, "action_", h10.a, "isTerminalAction_", "intervalMsec_"});
+        }
+        if (iD == 3) {
+            return new m10();
+        }
+        if (iD == 4) {
+            return new hi4(DEFAULT_INSTANCE);
+        }
+        if (iD == 5) {
+            return DEFAULT_INSTANCE;
+        }
+        if (iD != 6) {
+            throw null;
+        }
+        gs4 gs4Var = PARSER;
+        if (gs4Var != null) {
+            return gs4Var;
+        }
+        synchronized (m10.class) {
+            try {
+                qo0Var = PARSER;
+                if (qo0Var == null) {
+                    qo0Var = new qo0(DEFAULT_INSTANCE);
+                    PARSER = qo0Var;
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return qo0Var;
+    }
+}

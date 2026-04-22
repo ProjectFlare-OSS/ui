@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.wrappers.WrapperParanoid xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/slider"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:elevation="@dimen/elevation_volume_panel"
+    android:outlineProvider="bounds">
+    <LinearLayout
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:id="@+id/slider_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/toggle_mute_btn"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:layout_marginBottom="4dp"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:id="@+id/value_pct_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"/>
+    </LinearLayout>
+</com.tombayley.volumepanel.service.ui.wrappers.WrapperParanoid>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
+    <bool name="default_allow_changing_auto_brightness">false</bool>
+    <bool name="default_auto_change_main_slider">true</bool>
+    <bool name="default_change_volume_on_first_click">true</bool>
+    <bool name="default_coloros6_tap_outside_to_collapse">false</bool>
+    <bool name="default_custom_style_accent_icons">true</bool>
+    <bool name="default_custom_style_slider_fire_particles">@bool/default_fire_particles</bool>
+    <bool name="default_custom_style_slider_jump_to_touch">true</bool>
+    <bool name="default_custom_style_slider_wave_particles">@bool/default_wave_particles</bool>
+    <bool name="default_custom_style_wrappers_layout_type_merge">false</bool>
+    <bool name="default_dim_background">false</bool>
+    <bool name="default_fire_particles">true</bool>
+    <bool name="default_hide_panel_taking_screenshot">false</bool>
+    <bool name="default_ios_dim_background_while_sliding">true</bool>
+    <bool name="default_ios_overlay_allow_swiping_sliders">true</bool>
+    <bool name="default_miui_use_original_style">true</bool>
+    <bool name="default_one_ui_3_blur_panel">false</bool>
+    <bool name="default_panel_auto_dark_mode">false</bool>
+    <bool name="default_show_panel_as_expanded">false</bool>
+    <bool name="default_sound_on_volume_change">false</bool>
+    <bool name="default_swipe_to_open">false</bool>
+    <bool name="default_wave_particles">true</bool>
+    <bool name="enable_system_alarm_service_default">false</bool>
+    <bool name="enable_system_foreground_service_default">true</bool>
+    <bool name="enable_system_job_service_default">true</bool>
+    <bool name="workmanager_test_configuration">false</bool>
+</resources>

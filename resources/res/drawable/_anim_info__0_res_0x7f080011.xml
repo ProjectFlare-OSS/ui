@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:name="vector"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:name="path_1"
+        android:pathData="M 12 2.5 C 9.481 2.5 7.063 3.502 5.282 5.282 C 3.502 7.063 2.5 9.481 2.5 12 C 2.5 14.519 3.502 16.937 5.282 18.718 C 7.063 20.498 9.481 21.5 12 21.5 C 14.519 21.5 16.937 20.498 18.718 18.718 C 20.498 16.937 21.5 14.519 21.5 12 C 21.5 9.481 20.498 7.063 18.718 5.282 C 16.937 3.502 14.519 2.5 12 2.5 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:strokeMiterLimit="10"/>
+    <group android:name="group">
+        <path
+            android:name="path"
+            android:fillColor="#000"
+            android:pathData="M 12 11 C 11.448 11 11 11.448 11 12 L 11 16 C 11 16.552 11.448 17 12 17 C 12.552 17 13 16.552 13 16 L 13 12 C 13 11.448 12.552 11 12 11 Z"
+            android:strokeWidth="1"/>
+    </group>
+    <group
+        android:name="group_1"
+        android:pivotX="12"
+        android:pivotY="8">
+        <path
+            android:name="path_2"
+            android:fillColor="#000"
+            android:pathData="M 12 7 C 11.735 7 11.48 7.105 11.293 7.293 C 11.105 7.48 11 7.735 11 8 C 11 8.265 11.105 8.52 11.293 8.707 C 11.48 8.895 11.735 9 12 9 C 12.265 9 12.52 8.895 12.707 8.707 C 12.895 8.52 13 8.265 13 8 C 13 7.735 12.895 7.48 12.707 7.293 C 12.52 7.105 12.265 7 12 7 Z"
+            android:strokeWidth="1"/>
+    </group>
+    <path
+        android:name="filled"
+        android:fillColor="#000"
+        android:pathData="M 13.695 2.14 C 6.854 1.015 1.015 6.854 2.14 13.695 C 2.821 17.838 6.163 21.18 10.306 21.861 C 17.147 22.986 22.986 17.147 21.861 10.306 C 21.179 6.162 17.838 2.821 13.695 2.14 Z M 12 17 C 11.448 17 11 16.552 11 16 L 11 12 C 11 11.448 11.448 11 12 11 C 12.552 11 13 11.448 13 12 L 13 16 C 13 16.552 12.552 17 12 17 Z M 12 9 C 11.448 9 11 8.552 11 8 C 11 7.448 11.448 7 12 7 C 12.552 7 13 7.448 13 8 C 13 8.552 12.552 9 12 9 Z"
+        android:strokeWidth="1"
+        android:fillAlpha="0"/>
+</vector>

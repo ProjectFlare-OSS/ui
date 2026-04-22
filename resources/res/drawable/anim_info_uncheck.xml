@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/_anim_info_uncheck__0_res_0x7f080018">
+    <target
+        android:name="path"
+        android:animation="@drawable/_anim_info_uncheck__1_res_0x7f080019"/>
+    <target
+        android:name="path_3"
+        android:animation="@drawable/_anim_info_uncheck__2_res_0x7f08001a"/>
+    <target
+        android:name="path_1"
+        android:animation="@drawable/_anim_info_uncheck__3_res_0x7f08001b"/>
+</animated-vector>

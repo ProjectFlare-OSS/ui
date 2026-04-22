@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator
+        android:interpolator="@android:anim/overshoot_interpolator"
+        android:duration="500"
+        android:startOffset="500"
+        android:valueFrom="M 12 7 C 11.735 7 11.48 7.105 11.293 7.293 C 11.105 7.48 11 7.735 11 8 C 11 8.265 11.105 8.52 11.293 8.707 C 11.48 8.895 11.735 9 12 9 C 12.265 9 12.52 8.895 12.707 8.707 C 12.895 8.52 13 8.265 13 8 C 13 7.735 12.895 7.48 12.707 7.293 C 12.52 7.105 12.265 7 12 7 Z M 12 14 C 12 14 12 14 12 14 L 12 14 C 12 14 12 14 12 14 C 12 14 12 14 12 14 L 12 14 C 12 14 12 14 12 14 L 12 14 M 12 8 C 12 8 12 8 12 8 C 12 8 12 8 12 8 C 12 8 12 8 12 8 C 12 8 12 8 12 8 L 12 8"
+        android:valueTo="M 13.695 2.14 C 11.415 1.765 9.246 2.164 7.409 3.116 C 5.572 4.067 4.067 5.572 3.116 7.409 C 2.164 9.246 1.765 11.415 2.14 13.695 C 2.821 17.838 6.163 21.18 10.306 21.861 C 13.726 22.424 16.896 21.245 19.071 19.071 C 21.245 16.896 22.424 13.726 21.861 10.306 C 21.52 8.234 20.514 6.363 19.076 4.924 C 17.637 3.486 15.767 2.481 13.695 2.14 Z M 12 17 C 11.448 17 11 16.552 11 16 L 11 12 C 11 11.448 11.448 11 12 11 C 12.552 11 13 11.448 13 12 L 13 16 C 13 16.552 12.552 17 12 17 L 12 17 M 12 9 C 11.448 9 11 8.552 11 8 C 11 7.448 11.448 7 12 7 C 12.552 7 13 7.448 13 8 C 13 8.552 12.552 9 12 9 L 12 9"
+        android:valueType="pathType"
+        android:propertyName="pathData"/>
+    <objectAnimator
+        android:interpolator="@android:interpolator/fast_out_slow_in"
+        android:duration="50"
+        android:startOffset="500"
+        android:valueFrom="0"
+        android:valueTo="1"
+        android:valueType="floatType"
+        android:propertyName="fillAlpha"/>
+</set>

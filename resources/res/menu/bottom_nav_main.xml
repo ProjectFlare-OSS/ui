@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/anim_s_styles"
+        android:id="@+id/nav_styles"
+        android:title="@string/styles"/>
+    <item
+        android:icon="@drawable/anim_s_colors"
+        android:id="@+id/nav_style_settings"
+        android:title="@string/style_settings"/>
+    <item
+        android:icon="@drawable/anim_s_sliders_vertical_alt"
+        android:id="@+id/nav_customize"
+        android:title="@string/customize"/>
+    <item
+        android:icon="@drawable/anim_s_settings_rounded"
+        android:id="@+id/nav_advanced"
+        android:title="@string/advanced"/>
+    <item
+        android:icon="@drawable/anim_s_info"
+        android:id="@+id/nav_about_app"
+        android:title="@string/about_app"/>
+</menu>

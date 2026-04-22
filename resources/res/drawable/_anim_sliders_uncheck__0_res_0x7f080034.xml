@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:name="vector"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group android:name="group_2">
+        <path
+            android:name="path"
+            android:fillColor="#000"
+            android:pathData="M 18.442 13.267 L 20.265 13.267 L 20.265 22.089 C 20.265 22.592 19.857 23.001 19.353 23.001 C 18.85 23.001 18.441 22.593 18.441 22.089 L 18.441 13.267 L 18.442 13.267 Z"
+            android:strokeWidth="1"/>
+        <path
+            android:name="path_1"
+            android:fillColor="#000"
+            android:pathData="M 19.352 1 C 19.855 1 20.264 1.408 20.264 1.912 L 20.264 8.575 L 18.441 8.575 L 18.441 1.912 C 18.44 1.408 18.848 1 19.352 1 Z"
+            android:strokeWidth="1"
+            android:fillAlpha="0.4"/>
+        <path
+            android:name="path_2"
+            android:fillColor="#000000"
+            android:pathData="M 19.353 8.489 C 18.825 8.489 18.311 8.656 17.884 8.966 C 17.456 9.277 17.138 9.714 16.975 10.216 C 16.812 10.718 16.812 11.26 16.975 11.762 C 17.138 12.264 17.456 12.701 17.884 13.012 C 18.311 13.322 18.825 13.489 19.353 13.489 C 19.881 13.489 20.395 13.322 20.822 13.012 C 21.25 12.701 21.568 12.264 21.731 11.762 C 21.894 11.26 21.894 10.718 21.731 10.216 C 21.568 9.714 21.25 9.277 20.822 8.966 C 20.395 8.656 19.881 8.489 19.353 8.489 Z"
+            android:strokeColor="#000000"
+            android:strokeWidth="1.5"
+            android:strokeMiterLimit="10"/>
+    </group>
+    <group android:name="group">
+        <path
+            android:name="path_3"
+            android:fillColor="#000"
+            android:pathData="M 11.089 18.934 L 12.912 18.934 L 12.912 21.967 C 12.912 22.47 12.504 22.879 12 22.879 C 11.497 22.879 11.088 22.471 11.088 21.967 L 11.089 18.934 Z"
+            android:strokeWidth="1"/>
+        <path
+            android:name="path_4"
+            android:fillColor="#000"
+            android:pathData="M 12 1 C 12.503 1 12.912 1.408 12.912 1.912 L 12.912 14.429 L 11.089 14.429 L 11.089 1.912 C 11.088 1.408 11.496 1 12 1 Z"
+            android:strokeWidth="1"
+            android:fillAlpha="0.4"/>
+        <path
+            android:name="path_5"
+            android:fillColor="#000000"
+            android:pathData="M 12 14.3 C 11.337 14.3 10.701 14.564 10.232 15.032 C 9.764 15.501 9.5 16.137 9.5 16.8 C 9.5 17.463 9.764 18.099 10.232 18.568 C 10.701 19.036 11.337 19.3 12 19.3 C 12.663 19.3 13.299 19.036 13.768 18.568 C 14.236 18.099 14.5 17.463 14.5 16.8 C 14.5 16.137 14.236 15.501 13.768 15.032 C 13.299 14.564 12.663 14.3 12 14.3 Z"
+            android:strokeColor="#000000"
+            android:strokeWidth="1.5"
+            android:strokeMiterLimit="10"/>
+    </group>
+    <group android:name="group_1">
+        <path
+            android:name="path_6"
+            android:fillColor="#000"
+            android:pathData="M 3.856 8.801 L 5.68 8.801 L 5.68 21.967 C 5.68 22.47 5.272 22.879 4.768 22.879 C 4.265 22.879 3.856 22.471 3.856 21.967 L 3.856 8.801 Z"
+            android:strokeWidth="1"/>
+        <path
+            android:name="path_7"
+            android:fillColor="#000"
+            android:pathData="M 4.768 1 C 5.271 1 5.68 1.408 5.68 1.912 L 5.68 4.278 L 3.856 4.278 L 3.856 1.912 C 3.856 1.408 4.264 1 4.768 1 Z"
+            android:strokeWidth="1"
+            android:fillAlpha="0.4"/>
+        <path
+            android:name="path_8"
+            android:fillColor="#000000"
+            android:pathData="M 4.768 4.2 C 4.24 4.2 3.726 4.367 3.299 4.677 C 2.871 4.988 2.553 5.425 2.39 5.927 C 2.227 6.429 2.227 6.971 2.39 7.473 C 2.553 7.975 2.871 8.412 3.299 8.723 C 3.726 9.033 4.24 9.2 4.768 9.2 C 5.431 9.2 6.067 8.936 6.536 8.468 C 7.004 7.999 7.268 7.363 7.268 6.7 C 7.268 6.037 7.004 5.401 6.536 4.932 C 6.067 4.464 5.431 4.2 4.768 4.2 Z"
+            android:strokeColor="#000000"
+            android:strokeWidth="1.5"
+            android:strokeMiterLimit="10"/>
+    </group>
+</vector>

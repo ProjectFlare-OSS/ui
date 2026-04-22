@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">Tiada peranti disambung</string>
+    <string name="quick_settings_footer_audio_headset">Fon kepala</string>
+    <string name="quick_settings_footer_audio_speaker">Pembesar suara telefon</string>
+</resources>

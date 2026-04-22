@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory>
+        <com.tombayley.volumepanel.app.ui.stylecreator.preferences.ColorPreferencePremium
+            android:icon="@drawable/ic_color"
+            android:title="@string/background_color"
+            android:key="@string/key_custom_style_background_color"
+            android:defaultValue="@color/default_custom_style_panel_background_color"
+            app:attr_customStyleDataKey="background_color"
+            app:attr_requiresPremium="false"
+            app:cpv_dialogType="custom"
+            app:cpv_showAlphaSlider="true"/>
+        <com.tombayley.volumepanel.app.ui.stylecreator.preferences.MultiColorListPreferencePremium
+            android:icon="@drawable/ic_border"
+            android:title="@string/panel_outline"
+            android:key="@string/key_custom_style_panel_outline"
+            app:attr_customStyleDataKey="panel_outline_colors"
+            app:attr_requiresPremium="true"/>
+        <Preference
+            android:icon="@drawable/ic_border_settings"
+            android:title="@string/outline_settings"
+            android:key="custom_style_panel_outline_settings"/>
+        <Preference
+            android:icon="@drawable/ic_panel_screen_animation"
+            android:title="@string/panel_screen_animation"
+            android:key="@string/key_custom_style_screen_animation"/>
+        <com.tombayley.volumepanel.app.ui.modules.preferences.SingleAdPreference android:key="ad"/>
+        <com.tombayley.volumepanel.app.ui.stylecreator.preferences.SwitchPreferencePremium
+            android:icon="@drawable/ic_merged_panel"
+            android:title="@string/merge_sliders"
+            android:key="@string/key_custom_style_wrappers_layout_type"
+            android:defaultValue="@bool/default_custom_style_wrappers_layout_type_merge"
+            app:attr_customStyleDataKey="wrapper_layout_type"
+            app:attr_requiresPremium="false"/>
+        <com.tombayley.volumepanel.app.ui.modules.preferences.ToggleButtonDirectionPreference
+            android:icon="@drawable/ic_horiz"
+            android:title="@string/panel_position"
+            android:key="@string/key_custom_style_panel_position"
+            android:summary="@string/panel_position_desc"
+            app:attr_defaultValue="@string/default_custom_style_panel_position"
+            app:attr_entryIcons="@array/panel_position_side_icons"
+            app:attr_entryValues="@array/value_custom_style_panel_positions"/>
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:icon="@drawable/ic_corner"
+            android:key="@string/key_custom_style_panel_corner_radius"
+            android:defaultValue="@integer/default_custom_style_panel_corner_radius"
+            app:attr_seekbar_max="@integer/custom_style_radius_max"
+            app:attr_seekbar_min="@integer/custom_style_radius_min"
+            app:attr_showPlusMinus="true"
+            app:attr_summary="@string/style_creator_panel_radius_desc"
+            app:attr_title="@string/panel_corner_radius"/>
+    </PreferenceCategory>
+</PreferenceScreen>

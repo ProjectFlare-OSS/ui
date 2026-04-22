@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/customize">
+        <Preference
+            android:icon="@drawable/ic_sliders_vertical_alt_filled"
+            android:title="@string/slider_types"
+            android:key="slider_types"
+            android:summary="@string/slider_types_desc"/>
+        <com.tombayley.volumepanel.app.ui.preferences.CustomSwitchPreference
+            android:icon="@drawable/ic_auto"
+            android:title="@string/auto_change_main_slider"
+            android:key="@string/key_auto_change_main_slider"
+            android:summary="@string/auto_change_main_slider_desc"
+            android:defaultValue="@bool/default_auto_change_main_slider"/>
+        <com.tombayley.volumepanel.app.ui.premium.SwitchPreferenceCompatOverlay
+            android:icon="@drawable/ic_expand"
+            android:title="@string/show_panel_as_expanded"
+            android:key="@string/key_show_panel_as_expanded"
+            android:summary="@string/show_panel_as_expanded_desc"
+            android:defaultValue="@bool/default_show_panel_as_expanded"
+            app:attr_requiresPremium="true"/>
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:icon="@drawable/ic_vertical_align"
+            android:key="@string/key_panel_position_vertical_pct"
+            app:attr_seekbar_max="100"
+            app:attr_seekbar_min="0"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/panel_position_vertical_pct"
+            app:defaultValue="@integer/default_panel_position_vertical_pct"/>
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:icon="@drawable/ic_timer"
+            android:key="@string/key_panel_timeout"
+            app:attr_plusMinusAmount="10"
+            app:attr_seekbar_max="6000"
+            app:attr_seekbar_min="500"
+            app:attr_showPlusMinus="true"
+            app:attr_summary="@string/panel_timeout_desc"
+            app:attr_title="@string/panel_timeout"
+            app:attr_valueMult="0.001"
+            app:attr_valueSuffix="s"
+            app:defaultValue="@integer/default_panel_timeout"/>
+        <Preference
+            android:title="@string/title_activity_blacklist"
+            android:key="app_blacklist"
+            android:summary="@string/blacklist_desc"
+            app:icon="@drawable/ic_blacklist"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/swipe_to_open">
+        <com.tombayley.volumepanel.app.ui.preferences.CustomSwitchPreference
+            android:icon="@drawable/ic_swipe_left_right"
+            android:title="@string/swipe_to_open"
+            android:key="@string/key_swipe_to_open"
+            android:summary="@string/swipe_to_open_desc"
+            android:defaultValue="@bool/default_swipe_to_open"/>
+        <Preference
+            android:title="@string/swipe_to_open_other_positions_edit"
+            android:key="handle_top_bottom_styles_edit"
+            android:dependency="@string/key_swipe_to_open"/>
+    </PreferenceCategory>
+    <PreferenceCategory>
+        <Preference
+            android:title="@string/reset_to_default"
+            android:key="@string/key_reset_to_default"
+            app:icon="@drawable/ic_reset"/>
+    </PreferenceCategory>
+</PreferenceScreen>

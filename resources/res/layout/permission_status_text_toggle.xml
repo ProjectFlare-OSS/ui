@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true">
+    <TextView
+        android:textSize="20sp"
+        android:textColor="@color/colorAccent"
+        android:gravity="center"
+        android:id="@+id/permission_granted_view"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/permission_granted"
+        android:drawablePadding="8dp"
+        android:drawableEnd="@drawable/ic_check"
+        android:drawableTint="@color/colorPrimary"/>
+    <TextView
+        android:textSize="20sp"
+        android:textColor="@color/material_red"
+        android:gravity="center"
+        android:id="@+id/permission_not_granted_view"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/permission_not_granted"
+        android:drawablePadding="8dp"
+        android:drawableEnd="@drawable/ic_close"
+        android:drawableTint="@color/material_red"/>
+</LinearLayout>

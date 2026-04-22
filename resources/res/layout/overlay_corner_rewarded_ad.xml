@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/premium_overlay_max_size"
+    android:layout_height="@dimen/premium_overlay_max_size">
+    <FrameLayout
+        android:id="@+id/overlay_shadow"
+        android:background="@drawable/overlay_corner_shadow"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <FrameLayout
+        android:id="@+id/overlay_badge"
+        android:background="@drawable/overlay_corner_rewarded_ad"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

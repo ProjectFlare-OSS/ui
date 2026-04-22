@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">Ühendatud pole ühtki seadet</string>
+    <string name="quick_settings_footer_audio_headset">Peakomplekt</string>
+    <string name="quick_settings_footer_audio_speaker">Telefoni valjuhääldi</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/style_miui">
+        <com.tombayley.volumepanel.app.ui.preferences.CustomSwitchPreference
+            android:icon="@drawable/miui_sliders_area_background"
+            android:title="@string/miui_use_original_style"
+            android:key="@string/key_miui_use_original_style"
+            android:defaultValue="@bool/default_miui_use_original_style"/>
+    </PreferenceCategory>
+</PreferenceScreen>

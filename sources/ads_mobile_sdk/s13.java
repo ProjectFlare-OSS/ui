@@ -1,0 +1,19 @@
+package ads_mobile_sdk;
+
+/* JADX INFO: compiled from: r8-map-id-aac7fe1e18fbe6e7401f131ee32a7556f330ea2e966dec66d69adec84b94a114 */
+/* JADX INFO: loaded from: classes.dex */
+public final class s13 extends defpackage.nt1 implements defpackage.o81 {
+    public final /* synthetic */ Integer a;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public s13(Integer num) {
+        super(0);
+        this.a = num;
+    }
+
+    @Override // defpackage.o81
+    /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
+    public final String invoke() {
+        return "Creating Thread with priority offset " + this.a;
+    }
+}

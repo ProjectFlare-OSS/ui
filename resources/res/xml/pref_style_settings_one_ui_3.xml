@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="@string/style_one_ui_4">
+        <com.tombayley.volumepanel.app.ui.preferences.CustomSwitchPreference
+            android:icon="@drawable/ic_blur"
+            android:title="@string/blur_panel_background"
+            android:key="@string/key_one_ui_3_blur_panel"
+            android:summary="@string/blur_panel_background_desc_one_ui_3"
+            android:defaultValue="@bool/default_one_ui_3_blur_panel"/>
+        <com.tombayley.preferences.AdvancedSeekBarPreference
+            android:key="@string/key_one_ui_3_blur_amount"
+            android:defaultValue="@integer/default_one_ui_3_blur_amount"
+            app:attr_seekbar_max="@integer/panel_blur_max"
+            app:attr_seekbar_min="@integer/panel_blur_min"
+            app:attr_showPlusMinus="true"
+            app:attr_title="@string/blur_amount"/>
+        <com.tombayley.preferences.IconPreference
+            android:title="@string/custom_panel_shortcut_button_left"
+            android:key="@string/key_one_ui_3_panel_shortcut_left"
+            android:summary="@string/custom_panel_shortcut_button_desc"
+            android:defaultValue="@integer/default_one_ui_3_panel_shortcut_left"
+            app:attr_iconColor="?attr/colorTextSecondary"
+            app:iconSpaceReserved="false"/>
+        <com.tombayley.preferences.IconPreference
+            android:title="@string/custom_panel_shortcut_button_right"
+            android:key="@string/key_one_ui_3_panel_shortcut_right"
+            android:summary="@string/custom_panel_shortcut_button_desc"
+            android:defaultValue="@integer/default_one_ui_3_panel_shortcut_right"
+            app:attr_iconColor="?attr/colorTextSecondary"
+            app:iconSpaceReserved="false"/>
+    </PreferenceCategory>
+</PreferenceScreen>

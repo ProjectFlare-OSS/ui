@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="output_chooser_empty_hint">இணைக்கப்பட்ட சாதனம் ஏதுமில்லை</string>
+    <string name="quick_settings_footer_audio_headset">ஹெட்செட்</string>
+    <string name="quick_settings_footer_audio_speaker">தொலைபேசி ஸ்பீக்கர்</string>
+</resources>

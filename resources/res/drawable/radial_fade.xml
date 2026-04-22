@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#006ac5"/>
+    <size
+        android:height="@dimen/switch_fade_size"
+        android:width="@dimen/switch_fade_size"/>
+    <corners
+        android:topLeftRadius="@dimen/switch_fade_radius"
+        android:topRightRadius="@dimen/switch_fade_radius"
+        android:bottomLeftRadius="@dimen/switch_fade_radius"
+        android:bottomRightRadius="@dimen/switch_fade_radius"/>
+    <gradient
+        android:startColor="#4dffffff"
+        android:endColor="#00ffffff"
+        android:angle="0"
+        android:type="radial"
+        android:centerX="0.5"
+        android:centerY="0.5"
+        android:gradientRadius="@dimen/switch_fade_radius"/>
+</shape>

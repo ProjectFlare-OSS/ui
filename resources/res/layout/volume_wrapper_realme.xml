@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.wrappers.WrapperRealme xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.tombayley.volumepanel.service.ui.slidermaster.SliderMaster
+        android:id="@+id/slider"
+        android:paddingTop="24dp"
+        android:paddingBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/toggle_mute_btn"
+        android:background="@drawable/ripple_circle_inside"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"/>
+</com.tombayley.volumepanel.service.ui.wrappers.WrapperRealme>

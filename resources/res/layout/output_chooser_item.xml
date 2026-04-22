@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:background="@drawable/btn_borderless_rect"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:minHeight="@dimen/output_chooser_list_item_height">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center_vertical"
+        android:id="@android:id/icon"
+        android:padding="@dimen/output_chooser_dialog_icon_padding"
+        android:layout_width="@dimen/output_chooser_dialog_icon_size"
+        android:layout_height="match_parent"
+        app:tint="?android:attr/textColorPrimary"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <TextView
+            android:textSize="@dimen/output_chooser_list_item_title_text_size"
+            android:ellipsize="end"
+            android:gravity="left"
+            android:id="@android:id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:textSize="@dimen/output_chooser_list_item_summary_text_size"
+            android:id="@android:id/summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:breakStrategy="simple"/>
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center_vertical"
+        android:id="@android:id/icon2"
+        android:padding="14dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="48dp"
+        android:layout_height="match_parent"/>
+</LinearLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp">
+    <androidx.cardview.widget.CardView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/fire_background"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="0dp">
+        <com.tombayley.volumepanel.service.ui.fire.FireView
+            android:id="@+id/fire_preview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </androidx.cardview.widget.CardView>
+    <com.tombayley.volumepanel.app.ui.extensions.SwitcherXLayout
+        android:textColor="?attr/colorTextSoft"
+        android:id="@+id/switch_fire_particles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:attr_title="@string/particle_effects"/>
+</LinearLayout>

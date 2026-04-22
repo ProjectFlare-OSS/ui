@@ -1,0 +1,26 @@
+package defpackage;
+
+import ads_mobile_sdk.q33;
+import ads_mobile_sdk.s2;
+import ads_mobile_sdk.yg0;
+import android.os.Bundle;
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-aac7fe1e18fbe6e7401f131ee32a7556f330ea2e966dec66d69adec84b94a114 */
+/* JADX INFO: loaded from: classes.dex */
+public final class iv4 extends yg0 implements qw4 {
+    @Override // defpackage.qw4
+    public final Object a(Bundle bundle, ee0 ee0Var) {
+        for (Map.Entry entry : this.b.entrySet()) {
+            String str = (String) entry.getKey();
+            Object value = entry.getValue();
+            kf0 kf0Var = this.a;
+            Bundle bundle2 = bundle;
+            s2 s2Var = new s2("onAdMetadataChanged", str, value, null, bundle2);
+            kf0Var.getClass();
+            mk5.T(kf0Var, zv0.a, new q33(s2Var, null), 2);
+            bundle = bundle2;
+        }
+        return y44.a;
+    }
+}

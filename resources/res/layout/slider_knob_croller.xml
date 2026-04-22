@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.sliders.StyleKnobCroller xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.sdsmdg.harjot.crollerTest.Croller
+        android:layout_gravity="center"
+        android:id="@+id/slider"
+        android:layout_width="170dp"
+        android:layout_height="170dp"
+        app:back_circle_color="#ededed"
+        app:indicator_color="#0b3c49"
+        app:indicator_width="10"
+        app:is_continuous="true"
+        app:label=""
+        app:main_circle_color="#ffffff"
+        app:max="100"
+        app:min="0"
+        app:progress_primary_color="#0b3c49"
+        app:progress_primary_stroke_width="12"
+        app:progress_secondary_color="#eeeeee"
+        app:progress_secondary_stroke_width="6"
+        app:start_offset="45"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center"
+        android:id="@+id/knob_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"/>
+</com.tombayley.volumepanel.service.ui.sliders.StyleKnobCroller>

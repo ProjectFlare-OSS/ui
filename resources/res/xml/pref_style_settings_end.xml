@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory
+        android:title="@string/settings"
+        android:key="@string/key_style_settings_end">
+        <Preference
+            android:title="@string/dialog_apply_styles_settings_all_title"
+            android:key="apply_settings_to_all_styles"
+            app:icon="@drawable/ic_styles_new"/>
+        <Preference
+            android:title="@string/reset_to_default"
+            android:key="@string/key_reset_to_default"
+            app:icon="@drawable/ic_reset"/>
+    </PreferenceCategory>
+</PreferenceScreen>

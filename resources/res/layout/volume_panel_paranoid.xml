@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.panels.PanelParanoid xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:paddingBottom="2dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <include layout="@layout/panel_shortcuts"/>
+    <com.tombayley.volumepanel.service.ui.views.SliderArea
+        android:id="@+id/slider_area"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:animateLayoutChanges="true"
+        style="@style/DefaultPanelSliderFlex"/>
+    <androidx.cardview.widget.CardView
+        android:id="@+id/tools_area_card"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardElevation="@dimen/elevation_volume_panel">
+        <com.tombayley.volumepanel.app.ui.views.ArrowAnim
+            android:layout_gravity="center"
+            android:id="@+id/expand_btn"
+            android:layout_width="24dp"
+            android:layout_height="24dp"/>
+    </androidx.cardview.widget.CardView>
+</com.tombayley.volumepanel.service.ui.panels.PanelParanoid>

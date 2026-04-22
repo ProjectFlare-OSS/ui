@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp">
+    <com.tombayley.preferences.AdvancedSeekBarLayout
+        android:id="@+id/seekbar_layout_thumb_scale"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:attr_seekbar_max="30"
+        app:attr_seekbar_min="0"
+        app:attr_showPlusMinus="true"
+        app:attr_summary="@string/scale_change_thumb_desc"
+        app:attr_title="@string/scale_change"
+        app:attr_valueMult="0.1"
+        app:attr_valueSuffix="x"/>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.tombayley.volumepanel.service.ui.wrappers.WrapperCustom xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardElevation="0dp">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/wrapper_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.tombayley.volumepanel.service.ui.slidermaster.SliderMaster
+            android:id="@+id/slider"
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:elevation="@dimen/elevation_volume_panel"
+            android:outlineProvider="bounds"/>
+    </LinearLayout>
+</com.tombayley.volumepanel.service.ui.wrappers.WrapperCustom>
